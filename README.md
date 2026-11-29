@@ -25,19 +25,21 @@
 </details>
 
 <!-- PIT:START -->
-<p align="center"><img src="assets/pit-1-0.svg" width="100%" alt="Live pit game"></p>
+<p align="center"><img src="assets/pit-1-1.svg" width="100%" alt="Live pit game"></p>
 
 | Stay out | | |
 |:--:|:--:|:--:|
-| [**🔥 PUSH**](https://github.com/Nitheskumar123/Nitheskumar123/issues/new?title=pit%7Ccall%7C1-0%7Cpush&body=Just+press+the+green+Create+button.+Keep+the+title+unchanged.) | [**⚖️ BALANCED**](https://github.com/Nitheskumar123/Nitheskumar123/issues/new?title=pit%7Ccall%7C1-0%7Cbalanced&body=Just+press+the+green+Create+button.+Keep+the+title+unchanged.) | [**🔋 SAVE**](https://github.com/Nitheskumar123/Nitheskumar123/issues/new?title=pit%7Ccall%7C1-0%7Csave&body=Just+press+the+green+Create+button.+Keep+the+title+unchanged.) |
+| [**🔥 PUSH**](https://github.com/Nitheskumar123/Nitheskumar123/issues/new?title=pit%7Ccall%7C1-1%7Cpush&body=Just+press+the+green+Create+button.+Keep+the+title+unchanged.) | [**⚖️ BALANCED**](https://github.com/Nitheskumar123/Nitheskumar123/issues/new?title=pit%7Ccall%7C1-1%7Cbalanced&body=Just+press+the+green+Create+button.+Keep+the+title+unchanged.) | [**🔋 SAVE**](https://github.com/Nitheskumar123/Nitheskumar123/issues/new?title=pit%7Ccall%7C1-1%7Csave&body=Just+press+the+green+Create+button.+Keep+the+title+unchanged.) |
 
 | Box for new tyres | | | |
 |:--:|:--:|:--:|:--:|
-| [**🔴 SOFT**](https://github.com/Nitheskumar123/Nitheskumar123/issues/new?title=pit%7Ccall%7C1-0%7Cbox-soft&body=Just+press+the+green+Create+button.+Keep+the+title+unchanged.) | [**🟡 MEDIUM**](https://github.com/Nitheskumar123/Nitheskumar123/issues/new?title=pit%7Ccall%7C1-0%7Cbox-medium&body=Just+press+the+green+Create+button.+Keep+the+title+unchanged.) | [**⚪ HARD**](https://github.com/Nitheskumar123/Nitheskumar123/issues/new?title=pit%7Ccall%7C1-0%7Cbox-hard&body=Just+press+the+green+Create+button.+Keep+the+title+unchanged.) | [**🔵 WET**](https://github.com/Nitheskumar123/Nitheskumar123/issues/new?title=pit%7Ccall%7C1-0%7Cbox-wet&body=Just+press+the+green+Create+button.+Keep+the+title+unchanged.) |
+| [**🔴 SOFT**](https://github.com/Nitheskumar123/Nitheskumar123/issues/new?title=pit%7Ccall%7C1-1%7Cbox-soft&body=Just+press+the+green+Create+button.+Keep+the+title+unchanged.) | [**🟡 MEDIUM**](https://github.com/Nitheskumar123/Nitheskumar123/issues/new?title=pit%7Ccall%7C1-1%7Cbox-medium&body=Just+press+the+green+Create+button.+Keep+the+title+unchanged.) | [**⚪ HARD**](https://github.com/Nitheskumar123/Nitheskumar123/issues/new?title=pit%7Ccall%7C1-1%7Cbox-hard&body=Just+press+the+green+Create+button.+Keep+the+title+unchanged.) | [**🔵 WET**](https://github.com/Nitheskumar123/Nitheskumar123/issues/new?title=pit%7Ccall%7C1-1%7Cbox-wet&body=Just+press+the+green+Create+button.+Keep+the+title+unchanged.) |
 
 <details><summary><b>🏆 Top players</b></summary>
 
-_No players yet. Be the first name on this board._
+| # | Player | Calls |
+|:-:|:--|:-:|
+| 1 | [Nitheskumar123](https://github.com/Nitheskumar123) | 1 |
 
 </details>
 <!-- PIT:END -->

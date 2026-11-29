@@ -1,27 +1,35 @@
 {
   "race": 1,
-  "lap": 0,
+  "lap": 1,
   "you": {
     "tyre": "medium",
-    "wear": 0,
-    "battery": 60,
-    "time": 0.0,
+    "wear": 13,
+    "battery": 35,
+    "time": 89.3,
     "used": [
       "medium"
     ]
   },
   "rival": {
     "tyre": "medium",
-    "wear": 0,
-    "battery": 60,
-    "time": 0.0,
+    "wear": 13,
+    "battery": 35,
+    "time": 89.3,
     "used": [
       "medium"
     ]
   },
-  "radio": "Lights out soon. Make the first call.",
-  "history": [],
-  "players": {},
+  "radio": "Lap 1: PUSH 89.3s vs rival PUSH 89.3s",
+  "history": [
+    {
+      "lap": 1,
+      "user": "Nitheskumar123",
+      "call": "push"
+    }
+  ],
+  "players": {
+    "Nitheskumar123": 1
+  },
   "record": {
     "community": 0,
     "rival": 0
