@@ -1,8 +1,13 @@
 {
   "game": 1,
-  "moves": [],
-  "log": "New game. White to move.",
-  "players": {},
+  "moves": [
+    "d2d4",
+    "b8c6"
+  ],
+  "log": "Nitheskumar123 played d4, bot answered Nc6",
+  "players": {
+    "Nitheskumar123": 1
+  },
   "record": {
     "community": 0,
     "bot": 0,
