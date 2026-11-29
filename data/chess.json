@@ -1,0 +1,11 @@
+{
+  "game": 1,
+  "moves": [],
+  "log": "New game. White to move.",
+  "players": {},
+  "record": {
+    "community": 0,
+    "bot": 0,
+    "draw": 0
+  }
+}

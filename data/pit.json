@@ -1,0 +1,29 @@
+{
+  "race": 1,
+  "lap": 0,
+  "you": {
+    "tyre": "medium",
+    "wear": 0,
+    "battery": 60,
+    "time": 0.0,
+    "used": [
+      "medium"
+    ]
+  },
+  "rival": {
+    "tyre": "medium",
+    "wear": 0,
+    "battery": 60,
+    "time": 0.0,
+    "used": [
+      "medium"
+    ]
+  },
+  "radio": "Lights out soon. Make the first call.",
+  "history": [],
+  "players": {},
+  "record": {
+    "community": 0,
+    "rival": 0
+  }
+}
