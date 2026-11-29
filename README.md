@@ -25,7 +25,7 @@
 </details>
 
 <!-- PIT:START -->
-<p align="center"><img src="assets/pit.svg?v=1-0" width="100%" alt="Live pit game"></p>
+<p align="center"><img src="assets/pit-1-0.svg" width="100%" alt="Live pit game"></p>
 
 | Stay out | | |
 |:--:|:--:|:--:|
@@ -47,7 +47,7 @@ _No players yet. Be the first name on this board._
 **Visitors play White together against my bot.** Click any legal move below, then press **Create**. The list rebuilds after every turn.
 
 <!-- CHESS:START -->
-<p align="center"><img src="assets/chess.svg?v=1-0" width="100%" alt="Live chess game"></p>
+<p align="center"><img src="assets/chess-1-0.svg" width="100%" alt="Live chess game"></p>
 
 | Piece | Click a move |
 |:--|:--|
